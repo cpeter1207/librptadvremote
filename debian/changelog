@@ -1,3 +1,10 @@
+librptadvremote (0.1.0~alpha2-1) unstable; urgency=medium
+
+  * License project-owned source under GPL-2.0-or-later.
+  * Publish an exact Debian package manifest for Raspberry Pi image builds.
+
+ -- Chris Peterson <cpeter1207@users.noreply.github.com>  Fri, 04 Dec 2026 13:27:14 +0000
+
 librptadvremote (0.1.0~alpha1-1) unstable; urgency=medium
 
   * Initial shared remote-base operating-state and descriptor contract.
